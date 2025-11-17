@@ -7,19 +7,20 @@ information about various features of houses in California and their respective 
 
 1.Loading the dataset
 
-2.Converted to a pandas DataFrame for easier handling.
+2.Checking for missing values and duplicates,No missing or duplicate values were found in this dataset.
 
-3.Checking for missing values and duplicates,No missing or duplicate values were found in this dataset.
+3.Handling Outliers,detected and handled outliers in the 'Population' column using capping to reduce the effect of extreme values.
 
-4.Handling Outliers,detected and handled outliers in the 'Population' column using capping to reduce the effect of extreme values.
+4.Feature Engineering
 
-5.Encoding, not required as all features are numerical.
+5.Encoding
 
 6.Feature Scaling , applied StandardScaler to standardize the numerical features.
 
 7.Data Splitting
 
 # 2. Implemented the linear regression:
+
 # 3. Model Evaluation and Comparison
 
 Evaluate the performance of each algorithm using the following metrics:
@@ -30,8 +31,10 @@ Evaluate the performance of each algorithm using the following metrics:
 
 ○ R-squared Score (R2)
 
-# 4.Find Overfitting and underfitting 
+# 4.Check Overfitting and underfitting 
+
 # 5.Lisso and Ridege Regularization
+
 # **Tools & Libraries Used**
 
 1.Python 3.x
