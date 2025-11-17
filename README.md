@@ -33,7 +33,7 @@ Evaluate the performance of each algorithm using the following metrics:
 
 # 4.Check Overfitting and underfitting 
 
-# 5.Lisso and Ridege Regularization
+# 5.Lasso and Ridge Regularization
 
 # **Tools & Libraries Used**
 
